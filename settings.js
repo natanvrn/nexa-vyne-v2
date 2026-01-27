@@ -1,54 +1,54 @@
 /*═══════════════════════════════════════════════════════
- *  ⌬  YT NeoShiroko Labs
+ *  ⌬  Artificial Intelligence Nexa Vyne 
  *═══════════════════════════════════════════════════════
- *  🌐  Website     : https://www.neolabsofficial.my.id
- *  ⌨︎  Developer   : https://zass.cloud
- *  ▶︎  YouTube     : https://www.youtube.com/@shirokode
- *  ⚙︎  Panel Murah : pterokudesu.web.id
+ *  🌐  Website     : comming soon
+ *  ⌨︎  Developer   : Mr.Nv
+ *  ▶︎  Instagram   : https://www.instagram.com/@nexavyne.ai
+ *  ⚙︎  Panel Murah : pterokudesu.web.id 
  *
  *  ⚠︎  Mohon untuk tidak menghapus watermark ini
- *═══════════════════ © 2025 Zass Desuta ─════════════════════
+ *═══════════════════ © 2025 nexavyne-v2 ─════════════════════
  */
 import fs from "fs";
 import { pathToFileURL, fileURLToPath } from "url";
 import chalk from "chalk";
 //——————————[ Set Owner ]——————————//
-global.ytname = "https://www.youtube.com/@shirokode"
-global.location = "Abydos High School"
-global.ownername = "Zass Desuta"
-global.ownernumber = '6285298027445' 
+global.igname = "https://www.instagram.com/@nexavyne.ai"
+global.location = "Indonesia, Java"
+global.ownername = "Mr.Nv"
+global.ownernumber = '62895406447990' 
 global.lidownernumber = null; // biarin, wadah kosong :v
-global.email = "ok.shiroko@zass.cloud" // email (opsional)
+global.email = "naveciao@gmail.com" // email (opsional)
 
 //——————————[ Set Bot ]——————————//
-global.botname = '𝙽𝚎𝚘 𝙵𝚕𝚊𝚛𝚎 あ⁩'
+global.botname = 'Nexa Vyne V2'
 global.versi = '6.1'
-global.foot = '© ᴍᴀᴅᴇ ʙʏ ᴢᴀss ᴅᴇsᴜᴛᴀ'
+global.foot = '© ᴍᴀᴅᴇ ʙʏ mr.nv'
 global.idSaluran = ""
-global.namach = "𝙽𝚎𝚘'𝚂 𝙻𝚊𝚋𝚜 𝙲𝚑."
+global.namach = ""
 global.aiUsageCount = global.aiUsageCount || {};
 global.autoAiSessions = {};
 global.hias = "➤"
-global.pairing = "NEOFLARE"
+global.pairing = "NEXAVYNE"
 
 //——————————[ Set Sticker ]——————————//
-global.packname = ':: 𝙽𝚎𝚘 𝙵𝚕𝚊𝚛𝚎 ::'
-global.author = `\nWaBot By NeoShiroko Labs`
+global.packname = ':: nexavyne.ai ::'
+global.author = `\nWaBot By dev Mr.Nv`
 global.themeemoji = '🪀'
-global.wm = "⫹⫺ 𝚈𝚃 𝙽𝚎𝚘𝚂𝚑𝚒𝚛𝚘𝚔𝚘 𝙻𝚊𝚋𝚜"
+global.wm = "⫹⫺ ig nexavyne.ai"
 
 //——————————[ Set Link ]——————————//
-global.link = "https://whatsapp.com/channel/0029Vb6w7eO9sBIEUYRgeC30"
-global.namagc = "Marketplace¹ || Zass Official"
-global.linkgc = "https://chat.whatsapp.com/Bvdic3yrpFh5kTkk5oc5G0"
-global.web = "https://www.neolabsofficial.my.id"
+global.link = ""
+global.namagc = ""
+global.linkgc = ""
+global.web = ""
 global.prefa = ['!','.','#','💐']
 
 //——————————[ Set Payment ]——————————//
 global.dana = "Tidak Tersedia" // Isi no dana mu
 global.gopay = "Tidak Tersedia" // Isi no gopay mu
 global.ovo = "Tidak Tersedia" // Isi no ovo mu
-global.qris = "https://link_qr_mu.desu" // pakai fitur .tourl untuk ubah foto ke link
+global.qris = "Tidak Tersedia" // pakai fitur .tourl untuk ubah foto ke link
 global.an = {
   dana: "Nama dana",
   gopay: "Nama Gopay",
